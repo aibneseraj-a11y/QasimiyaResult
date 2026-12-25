@@ -1,0 +1,12 @@
+মোবাইল দিয়ে APK তৈরি করার নির্দেশনা
+
+এই ZIP-এ Android Studio সোর্স প্রজেক্টের সঙ্গে GitHub Actions বিল্ড ফাইল যোগ করা হয়েছে। GitHub-এর ক্লাউড কম্পিউটার APK তৈরি করবে; আপনার ফোনে Android Studio লাগবে না।
+
+১) GitHub-এ একটি অ্যাকাউন্ট খুলুন/লগইন করুন: https://github.com
+২) New repository তৈরি করুন। নাম দিন QasimiyaResult এবং Public বা Private যেকোনোটি বেছে নিন।
+৩) ZIP ফাইলটি ফোনে Extract করুন। ভেতরের QasimiyaResultAndroid ফোল্ডারের সব ফাইল ও ফোল্ডার (বিশেষ করে .github ফোল্ডারসহ) রিপোজিটরির মূল জায়গায় আপলোড করুন। শুধু ZIP ফাইলটি আপলোড করলে হবে না।
+৪) GitHub রিপোজিটরির Actions ট্যাবে যান। “Build Qasimiya Result APK” workflow নির্বাচন করে “Run workflow” চাপুন।
+৫) কাজ শেষ হলে সবুজ Success দেখাবে। সেই রান খুলে নিচের Artifacts থেকে Qasimiya-Result-APK ডাউনলোড করুন।
+৬) ডাউনলোড করা artifact ZIP Extract করে app-debug.apk ফাইলটি ফোনে ইনস্টল করুন। Android-এ প্রয়োজন হলে Browser/Files-এর জন্য “Install unknown apps” অনুমতি দিন।
+
+নোট: GitHub-এ কোড আপলোড করলে সেটি আপনার নির্বাচিত repository-তে থাকবে। ব্যক্তিগত রাখতে চাইলে Private repository নির্বাচন করুন। APK এখনো এই প্যাকেজে তৈরি নেই; GitHub Actions-এ বিল্ড সফল হলে তৈরি হবে।
